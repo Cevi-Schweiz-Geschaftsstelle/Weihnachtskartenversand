@@ -75,7 +75,7 @@ Oben stehen vier Kacheln, die sich anklicken lassen:
    - **Untergruppe zuweisen:** Ein Klick auf den Namen einer Person (oder auf ihre Kategorie unter „Gefunden in“) öffnet ein kleines Fenster. Dort lässt sich pro Kategorie die Untergruppe wählen, „keine Untergruppe“ setzen oder direkt eine **neue Untergruppe** anlegen. Danach richtet sich die Zuständigkeit nach der Untergruppe (sonst nach der Kategorie). Das funktioniert für alle Personen: aus Excel, aus der Cevi DB und von Hand erfasst. Die Wahl bleibt auch nach einem neuen Import erhalten. Wählt man wieder die Gruppe aus der Liste, gilt wieder die Liste.
    - Ganz oben in der Liste links steht **📋 Masterliste**: alle Empfänger\*innen mit Suche, Filtern und dem Gesamt-Export (früher ein eigener Reiter). Filter: Kategorie, **Untergruppe** (erscheint nur, wenn die gewählte Kategorie Untergruppen hat; eine Obergruppe schliesst ihre Untergruppen ein, „– ohne Untergruppe –“ zeigt die direkt in der Kategorie) und Zuständige. Das Häkchen **„nur ausgeblendete“** zeigt nur die ausgeblendeten Personen (mit Anzahl).
    - **🏷 Etiketten:** Alle Adressen der gewählten Person auf A4-Etikettenbögen drucken.
-     - Bögen: Avery Zweckform 3475, 3474, 3422, L7160, L7163 oder eigene Masse.
+     - Bögen: Avery Zweckform 3475, 3474, 3422, L7160, L7163, HERMA 4272 oder eigene Masse.
      - Sortiert nach Name oder PLZ, optional nur nicht erledigte.
      - Startposition für angebrauchte Bögen, Probedruck mit Rahmen, Vorschau.
      - Im Druckfenster Skalierung 100 % und Ränder „Keine" wählen.
